@@ -63,5 +63,5 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TomasLlera&show_icons=true&theme=radical" alt="TomasLlera's GitHub stats" width="400"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=TomasLlera&show_icons=true&theme=radical&cache_seconds=1800" alt="TomasLlera's GitHub stats" width="400"/>
 </p>
