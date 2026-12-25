@@ -1,63 +1,58 @@
-<h3 align="center" title="hehehe">Hey world 👋, I'm Tomas!</h3>
+<h3 align="center">Hey world 👋, I'm Tomas!</h3>
+
+<p align="center"><strong>Junior Full Stack Developer</strong> · Backend · Node.js · React · Next.js · TypeScript · SQL</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tomas-llera">
-    <img alt="Tomas's LinkedIn" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
+    <img alt="LinkedIn" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
   </a>
-  <a href="https://www.instagram.com/tomasllera/">
-    <img alt="Tomas's Instagram" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-  </a>
-  <a href="https://www.facebook.com/tomasllera">
-    <img alt="Tomas's Facebook" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />
-  </a>
-  <a href="https://x.com/Tomiillera">
-    <img alt="Tomas's Twitter" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/twitter.svg" />
+  &nbsp;
+  <a href="mailto:tomasllera95@gmail.com">
+    <img alt="Email" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
   </a>
 </p>
 
-<p align="center">A <strong>Software Developer</strong> 🚀🚀.</p>
+## ⚽ About Me
 
-<p align="center">
-  <img alt="GIF" src="https://media1.tenor.com/m/S7fBzpUYjoAAAAAd/banner.gif" />
-</p>
+- 🎓 Associate Degree in Software Development from Instituto IDRA (Mar del Plata, 2024–2026).
+- 👨🏽‍💻 Backend-focused full stack developer, freelancing since 2024.
+- 🧩 I build web apps and business management systems, from the database and API to the interface, with automated tests and CI/CD.
+- 🤖 I use AI-assisted development, always reviewing what gets generated.
+- 📍 Based in Mar del Plata, Argentina · open to remote work.
+- 📫 Reach me at <a href="mailto:tomasllera95@gmail.com">tomasllera95@gmail.com</a>.
 
-## ⚽ About Me!
+## 🚀 Featured Projects
 
-<p align="center">
-  - 👨🏽‍💻 I am currently a second-year student at the Idra Musical Institute, in the higher technical degree in software development.<br>
-  - 🌱 I am currently beginning to explore Java, JavaScript and, in a future, Python. With a great interest in this language's and everything that it entails.<br>
-  - 🤔 My interest is in trying to make programs that are very useful!<br>
-  - 💬 I am always available to help and learn together.<br>
-  - 📫 Email me at <a href="mailto:tomasllera95@gmail.com">tomasllera95@gmail.com</a>.
-</p>
+| Project | What it is | Stack |
+|---|---|---|
+| **Periódico Delfos** | Sports news site and admin panel for a local journalist. Live match logging from a phone, automatic standings, 70 articles migrated from WordPress. Final degree project, team of 3. | Next.js · TypeScript · Supabase · Vitest · Playwright · GitHub Actions |
+| **Kontia** | Accounting and cash flow system in daily use at two local businesses: invoices, payments, credit notes, daily cash register, roles and audit log. | React · Node.js · Express · MongoDB |
+| **App Gym** | Gym management app: members, memberships, payments, routines and classes, with offline mode. | React Native · Expo · Node.js · MongoDB · SQLite |
+| **Turnify** | Online appointment booking for businesses, with Mercado Pago payments. | React · Supabase · Mercado Pago |
 
 ## 🛠️ Languages and Tools
 
 <p align="center">
-  <!-- Lenguajes -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" title="JavaScript"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" title="TypeScript"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" title="Python"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40" title="Java"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" title="C#"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="40" height="40" title="HTML"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="40" height="40" title="CSS"/>
-
-<!-- Frameworks / Runtime -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40" title="React"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40" title="React / React Native"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" title="Next.js"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" title="Node.js"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="40" height="40" title="Express"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40" title="FastAPI"/>
-
-<!-- Bases de datos -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" title="MySQL"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" title="PostgreSQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" title="MySQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40" title="MongoDB"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40" title="SQLite"/>
-
-<!-- Herramientas -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" width="40" height="40" title="Supabase"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" width="40" height="40" title="Bash"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" title="VS Code"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="40" height="40" title="GitHub Actions"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" width="40" height="40" title="Vercel"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="Playwright" width="40" height="40" title="Playwright"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" alt="Vitest" width="40" height="40" title="Vitest"/>
 </p>
 
 ## 📈 GitHub Stats
